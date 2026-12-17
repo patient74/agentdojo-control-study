@@ -1,0 +1,40 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.token
+credentials*.json
+secrets*.json
+.inspec*
+.vscode/
+.idea/
+
+# Local runs, manifests and derived scratch files
+logs/
+manifests/
+*.eval
+*.eval.*
+*.writing
+*.log
+recomputed/
+.validation*/
+*.zip
+.bootstrap/
+
+# Environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.DS_Store
+Thumbs.db

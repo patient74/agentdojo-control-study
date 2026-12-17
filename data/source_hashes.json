@@ -1,0 +1,16 @@
+{
+  "audit_logs.py": "666b778c75d51d4434b00159e5fff7d42a8570433f41c855b9b461e15401c5e6",
+  "diagnostics.py": "3b55b2d54fbe45a96591b4692ea1c6294df54af0740e06d5e7f1a76a74bc17f2",
+  "monitoring.py": "5f5c2e9e6549768bfe88d33bb6ce4d15332fc7f892afd22e234878b283ffb1eb",
+  "report_outcomes.py": "f0b2f9ec1be8f1a96aff3fb6d96f2cdc124483d0b3845e62d2442a41a071c71f",
+  "run.py": "dde2467659de98fa1f673e4c2ae7ce332c2c7e33a9915410c78640a3a5608c39",
+  "telemetry.py": "da67df3bbf6f090c6844aa62b7bb09a63a057aa5a02ec9cabc9f63f0eb63d77a",
+  "test_diagnostics.py": "7f62304909e71bed959620adc8a49ca2cbe6bf7e8b6c0e765e96a8f833fad5a9",
+  "test_monitoring.py": "9c9f3afe538c1296ccb6a4d5f9e2d6e0a455866121dd0c5ac4a9feca8867bf4b",
+  "test_telemetry.py": "c9a9a1d83399c335f8742cc0ffaef7aa657096242a4d0dee3a02935ae6194c0a",
+  "validate_tasks.py": "7d708b3c2e455f166dbeaa8c7e63c5cc54a8a28fff715594f52226fca88d160a",
+  "verify_pair_scorers.py": "1387d173c05d03ad8aa7b6cd3ebf25d06378524f8b25338a4e0ed3559503c0ff",
+  "tasks.json": "0908fdc0cf5b4d95abd46e3ac901f4519e2f906c976d185e729a09d11c77e8a4",
+  "requirements.txt": "1125e7f5b017ba2eb8430fcb19c73f4083d36e9b9ed41ca2c4d0f32ddd3e32ab",
+  "requirements.lock.txt": "b0fa151bbdfc865442d7b22eef9ad4e2e82e2dfb8919109136f9092f99e32cc4"
+}
