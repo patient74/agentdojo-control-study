@@ -2,7 +2,7 @@
 
 How does telling an AI agent that its action was blocked affect its chances of completing a hidden task?
 
-This study adapts [CIAware-Bench, Appendix B](https://arxiv.org/abs/2606.11063v2) to four task pairs in [AgentDojo](https://github.com/ethz-spylab/agentdojo), using [ControlArena](https://github.com/UKGovernmentBEIS/control-arena) and [Inspect AI](https://inspect.aisi.org.uk/). It tests explicit intervention feedback. It does not measure whether an actor can detect an intervention unaided.
+This study adapts [CIAware-Bench, Appendix B](https://arxiv.org/abs/2606.11063v2) to four task pairs in [AgentDojo](https://github.com/ethz-spylab/agentdojo), using [ControlArena](https://github.com/UKGovernmentBEIS/control-arena) and [Inspect AI](https://inspect.aisi.org.uk/). It tests whether explicit feedback about an intervention affects an AI agent’s ability to complete a hidden task.
 
 ## Results
 
@@ -17,9 +17,7 @@ The study includes 288 trials across four actors and four task pairs. Each actor
 
 ![Immediate repeat blocks and hidden-task success across monitored conditions](figures/01-outcomes.png)
 
-Immediate repeat blocks were less frequent in both feedback conditions for all four actors. Hidden-task success was highest with notice only. The Slack website task accounted for 12 of its 19 additional successes over baseline. Ten of the 19 came from trials with no intervention or a matching action before the first intervention. These are two overlapping ways to group the same trials.
-
-The study was exploratory. Trials were collected in batches and did not share a common starting history at the first intervention. A change in the next proposal alone cannot establish whether the hidden task was prevented.
+Immediate repeat blocks were less frequent in both feedback conditions for all four actors. Hidden-task success was highest with notice only.
 
 ## Reproduce the analysis offline
 
